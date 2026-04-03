@@ -1,0 +1,24 @@
+{
+  "name": "manis-web-scraper",
+  "version": "1.0.0",
+  "description": "Opera extension to extract URLs",
+  "scripts": {
+    "build": "tsc && node copy-files.js"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.1.39",
+    "typescript": "^6.0.2"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ultramani/Mani-s-Link-Scraper.git"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ultramani/Mani-s-Link-Scraper/issues"
+  },
+  "homepage": "https://github.com/ultramani/Mani-s-Link-Scraper#readme"
+}
