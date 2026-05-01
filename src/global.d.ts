@@ -16,3 +16,8 @@ type ExtensionMessage =
   | UrlUpdateMessage
   | GetTabUrlsMessage
   | GetFrameUrlsMessage;
+
+type Scan = {
+  id: number;
+  urls: string[];
+};

@@ -3,7 +3,7 @@
   "name": "Mani's Web Scraper",
   "version": "1.0.0",
   "description": "Extracts useful data from the current page.",
-  "permissions": ["activeTab", "scripting", "tabs", "downloads"],
+  "permissions": ["activeTab", "scripting", "tabs", "downloads","storage"],
   "host_permissions": ["<all_urls>"],
   "background": {
     "service_worker": "background.js"
